@@ -188,3 +188,15 @@ knowledge.register_adapter(name: :custom, klass: MyCustomAdapter, enable: true)
 # Somewhere else in the code, disable your adapter
 knowledge.disable_adapter(name: :custom)
 ```
+
+## Passing custom parameters to your adapter
+
+```ruby
+# Get your learner instance
+knowledge = Knowledge::Learner.new
+variables = { super_secret_key: 's3cret' }
+knowledge.register_adapter(name: :custom, klass: MyCustomAdapter, variables: variables, enable: true)
+
+# And add as many additional params as you need.
+knowledge.add_adapter_param(name: :base_path, value: '/api/v1/')
+```

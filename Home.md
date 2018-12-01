@@ -16,3 +16,11 @@ knowledge.gather!
 
 Knowledge::Configuration.key # => "value"
 ```
+
+### Setting a variable manually
+
+```ruby
+knowledge.setter.set(name: :foo, value: 42)
+
+Knowledge::Configuration.foo # => 42
+```

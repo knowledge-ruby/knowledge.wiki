@@ -1,6 +1,11 @@
 # Knowledge
 
+Knowledge allows you to manage your project's configuration.
+You can use Knowledge::Configuration as your project's config or use your own setter to chose how and where you want to set config vars.
+
 ## Basic Examples
+
+### Using defaults
 
 ```ruby
 knowledge = Knowledge::Learner.new

@@ -17,6 +17,43 @@ knowledge.gather!
 Knowledge::Configuration.key # => "value"
 ```
 
+### Using a config file
+
+```yml
+key: value
+```
+
+```ruby
+knowledge = Knowledge::Learner.new
+
+knowledge.use(name: :file)
+knowledge.variables = 'path/to/file.yml'
+knowledge.gather!
+
+Knowledge::Configuration.key # => "value"
+```
+
+### Using a config file with different envs
+
+```yml
+development:
+    key: value
+production:
+    key: other_value
+```
+
+```ruby
+Knowledge.config.environment = :production
+
+knowledge = Knowledge::Learner.new
+
+knowledge.use(name: :file)
+knowledge.variables = 'path/to/file.yml'
+knowledge.gather!
+
+Knowledge::Configuration.key # => "other_value"
+```
+
 ### Setting a variable manually
 
 ```ruby

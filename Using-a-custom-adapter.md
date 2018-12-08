@@ -1,3 +1,7 @@
+## Creating your adapter
+
+To have more details on how to create your adapter, have a look at `Creating your adapter` wiki page
+
 ## Registering your adapter
 
 ### Basic version
